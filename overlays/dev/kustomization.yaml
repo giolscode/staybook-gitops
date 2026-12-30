@@ -9,4 +9,4 @@ resources:
 images:
 - name: staybook-front
   newName: ghcr.io/giolscode/staybook-front
-  newTag: sha-e358e41
+  newTag: sha-5ab894b
