@@ -7,3 +7,9 @@ resources:
   - 10-qdrant.yaml
   - 11-ollama.yaml
   - 20-rag-service.yaml
+
+replicas:
+  - name: ollama
+    count: 0
+  - name: rag-service
+    count: 0
